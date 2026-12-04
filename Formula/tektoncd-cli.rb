@@ -5,11 +5,11 @@
 class TektoncdCli < Formula
   desc "Tekton CLI - The command line interface for interacting with Tekton"
   homepage "https://github.com/tektoncd/cli"
-  version "0.46.3"
+  version "0.47.1"
 
   on_macos do
-    url "https://github.com/tektoncd/cli/releases/download/v0.46.3/tkn_0.46.3_Darwin_all.tar.gz"
-    sha256 "3b08fd94c8dcc47e6fbdaaaee8896bd6e0279f169efa8030f56f68cd4b6ff1b9"
+    url "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Darwin_all.tar.gz"
+    sha256 "5f2fd97244c8c519da82d197eb6ddad818c93fb247b3f1026f4f3f2d6740fb8c"
 
     define_method(:install) do
       bin.install_symlink "tkn" => "kubectl-tkn"
@@ -24,8 +24,8 @@ class TektoncdCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tektoncd/cli/releases/download/v0.46.3/tkn_0.46.3_Linux_x86_64.tar.gz"
-      sha256 "b5e45bd6bec6eec9ded64602f61c647de7771f927d2c4c66481ef3a870bd2aeb"
+      url "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Linux_x86_64.tar.gz"
+      sha256 "0c6eba5fd195831b302a266070fcd819e1bf6ffdbdad2ea58e8ac7624ade5cfc"
       define_method(:install) do
         bin.install_symlink "tkn" => "kubectl-tkn"
         bin.install "tkn" => "tkn"
@@ -37,8 +37,8 @@ class TektoncdCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tektoncd/cli/releases/download/v0.46.3/tkn_0.46.3_Linux_aarch64.tar.gz"
-      sha256 "f01971fd116cf2ecd0aca95bf0138d2bf74e4300eebf754c0b3f9c7ea0e3ca83"
+      url "https://github.com/tektoncd/cli/releases/download/v0.47.1/tkn_0.47.1_Linux_aarch64.tar.gz"
+      sha256 "6a68cb28fac546756754d92ebef881e72640256ae3cc6cbcf29d17050e48f046"
       define_method(:install) do
         bin.install_symlink "tkn" => "kubectl-tkn"
         bin.install "tkn" => "tkn"
